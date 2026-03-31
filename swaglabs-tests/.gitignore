@@ -1,0 +1,9 @@
+node_modules/
+playwright-tests/node_modules/
+playwright-tests/screenshots/
+playwright-tests/videos/
+playwright-tests/reports/
+playwright-report/
+test-results/
+.playwright-cache/
+*.log

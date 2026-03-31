@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.42.0",
-    "@types/node": "^20.11.0",
+    "@types/node": "^20.19.37",
     "typescript": "^5.3.3"
   }
 }
