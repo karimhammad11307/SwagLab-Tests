@@ -1,0 +1,20 @@
+{
+  "name": "swaglabs-playwright-tests",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript automated test suite for SauceDemo (SwagLabs)",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:login": "playwright test tests/login.spec.ts --headed",
+    "test:inventory": "playwright test tests/inventory.spec.ts --headed",
+    "test:cart": "playwright test tests/cart.spec.ts --headed",
+    "test:checkout": "playwright test tests/checkout.spec.ts --headed",
+    "test:edge": "playwright test tests/edge-cases.spec.ts --headed",
+    "report": "playwright show-report reports"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.42.0",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  }
+}
